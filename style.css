@@ -1,0 +1,158 @@
+ * {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(to bottom, #fff1f8, #ffd6e8);
+  color: #333;
+  overflow-x: hidden;
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(255,255,255,0.8);
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 15px 0;
+  z-index: 1000;
+  backdrop-filter: blur(5px);
+}
+
+nav a {
+  text-decoration: none;
+  font-weight: 600;
+  color: #ff007f;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #ff69b4;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 120px 20px 60px 20px;
+}
+
+section {
+  margin-bottom: 100px;
+  text-align: center;
+}
+
+h1, h2 {
+  color: #ff007f;
+  margin-bottom: 30px;
+}
+
+/* Cards */
+.card-row {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 300px;
+  background: #fff0f5;
+  border-radius: 15px;
+  padding: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+/* Typewriter */
+.typewriter {
+  display: inline-block;
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 2px solid #ff007f;
+  font-size: 2rem;
+  animation: typing 2s steps(30) forwards;
+}
+
+.delay-1 { animation-delay: 2.5s; }
+
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+/* Buttons */
+.button-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 30px;
+}
+
+button {
+  padding: 12px 25px;
+  font-size: 1rem;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#yesBtn { background: #ff69b4; color: #fff; }
+#noBtn { background: #ffc0cb; color: #fff; }
+
+button:hover { transform: scale(1.1); }
+
+footer {
+  text-align: center;
+  padding: 20px 0;
+  font-weight: 600;
+  color: #ff007f;
+}
+
+/* Canvas */
+#fireworksCanvas {
+  width: 100%;
+  height: 400px;
+  display: block;
+  margin-top: 30px;
+}
+ 
+  /* Default (desktop) */
+.card-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+.card {
+  width: 300px;
+  background: #fff0f5;
+  border-radius: 15px;
+  padding: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Tablet (medium screens: 768px and below) */
+@media (max-width: 768px) {
+  .card-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .card {
+    width: 45%; /* 2 cards per row */
+    max-width: 300px;
+  }
+}
+ 
